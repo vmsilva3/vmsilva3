@@ -1,20 +1,8 @@
-## Olá, meu nome é Vitor Silva! 👋
 
-🎓 Curso Análise e Desenvolvimento de Sistemas na Universidade UniCesumar.
 
-⚡ Atualmente estou aperfeiçoando meus conhecimentos em JavaScript na Origamid.
-
-💻 Buscando me especializar em Dados e nas tecnologias do Front-end.
-
-## Tecnologias e Ferramentas:
+## Tecnologias:
 
 [![My Skills](https://skillicons.dev/icons?i=python,html,css,js,ts,figma,vscode,git,github)](https://skillicons.dev)
-
-## Estatísticas do GitHub:
-<div>
-<img src="https://github-readme-stats.vercel.app/api?username=vmsilva3&hide_rank=true&show_icons=true&theme=react" height="160" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=vmsilva3&layout=compact&theme=react" height="160" />
-</div>
 
 ## Social:
 
