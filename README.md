@@ -20,7 +20,7 @@ Desenvolvedor full stack especializado em sistemas para o varejo. Hoje construo 
 
 ### 🚀 Projetos em destaque
 
-#### 📱 GestorCell
+#### 📱 Givtec
 **Sistema de gestão para lojas de celular**: estoque por IMEI, venda com troca, assistência técnica, financeiro e cotação de fornecedores.
 
 - Monorepo TypeScript (pnpm workspaces) com regras de negócio em pacotes separados (`core`, `db`)
